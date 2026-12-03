@@ -1,65 +1,21 @@
-<!-- GitHub Profile README | Christof145 | Stats-only Tokyo Night -->
+<!-- GitHub Profile README | Christof145 | Stats-only, aligned Tokyo Night -->
+<div align="center">Christof145
+GitHub activity & contributions
 
-<div align="center">
+<a href="https://github.com/Christof145?tab=overview">Contribution history</a> · <a href="https://github.com/pulls?q=is%3Apr+author%3AChristof145">Pull requests</a> · <a href="https://github.com/issues?q=author%3AChristof145">Issues</a>
 
-# Hey, I'm Christof 👋
 
-**My GitHub activity, in numbers.**
 
-[![Profile](https://img.shields.io/badge/GitHub-Christof145-7aa2f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Christof145)
-[![Commits](https://img.shields.io/badge/Explore-Commit_History-bb9af7?style=for-the-badge&logo=git&logoColor=white)](https://github.com/Christof145?tab=overview)
-[![Pull Requests](https://img.shields.io/badge/Explore-Pull_Requests-9ece6a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3AChristof145)
+<!-- One wide dashboard card includes the default GitHub metrics and extra contributions, reviews, PRs and discussions. -->
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <img width="760" src="https://github-stats-extended.vercel.app/api?username=Christof145&amp;theme=tokyonight&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;card_width=760&amp;include_all_commits=true&amp;contribs_include_own_repos=true&amp;show=contributions,all_time_contribs,reviews,prs_merged,prs_merged_percentage,prs_authored,prs_commented,prs_reviewed,issues_authored,issues_commented,discussions_started,discussions_answered" alt="GitHub statistics, contributions and collaboration for Christof145" />
+</a>
+<!-- Two matching-width cards form one row on desktop and naturally wrap on narrow screens. -->
+<a href="https://github.com/stats-organization/github-stats-extended"><img width="375" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Christof145&amp;layout=compact&amp;langs_count=10&amp;card_width=375&amp;theme=tokyonight&amp;hide_border=true&amp;size_weight=0.5&amp;count_weight=0.5" alt="Programming language breakdown for Christof145" /></a>
+<a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img width="375" src="https://streak-stats.demolab.com?user=Christof145&amp;theme=tokyonight&amp;hide_border=true&amp;card_width=375" alt="GitHub contribution streak for Christof145" /></a>
 
-</div>
-
----
-
-## 📊 Overall GitHub stats
-
-<div align="center">
-
-[![GitHub stats for Christof145](https://github-stats-extended.vercel.app/api?username=Christof145&theme=tokyonight&show_icons=true&hide_border=true&include_all_commits=true&show=contributions,all_time_contribs,reviews,prs_merged,prs_merged_percentage&contribs_include_own_repos=true)](https://github.com/stats-organization/github-stats-extended)
-
-</div>
-
-## 🔎 Pull requests, reviews & discussions
-
-<div align="center">
-
-[![Detailed GitHub participation for Christof145](https://github-stats-extended.vercel.app/api?username=Christof145&theme=tokyonight&show_icons=true&hide_border=true&hide_rank=true&include_all_commits=true&show=prs_authored,prs_commented,prs_reviewed,issues_authored,issues_commented,discussions_started,discussions_answered)](https://github.com/stats-organization/github-stats-extended)
-
-</div>
-
-## 🧑‍💻 Programming languages
-
-<div align="center">
-
-[![Top programming languages for Christof145](https://github-stats-extended.vercel.app/api/top-langs/?username=Christof145&layout=compact&langs_count=12&theme=tokyonight&hide_border=true&size_weight=0.5&count_weight=0.5)](https://github.com/stats-organization/github-stats-extended)
-
-</div>
-
-## 📈 Contribution activity
-
-<div align="center">
-
-[![GitHub contribution activity graph for Christof145](https://github-readme-activity-graph.vercel.app/graph?username=Christof145&theme=tokyo-night&hide_border=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
-
-</div>
-
-## 🔥 Contribution streak
-
-<div align="center">
-
-[![GitHub contribution streak for Christof145](https://streak-stats.demolab.com?user=Christof145&theme=tokyonight&hide_border=true)](https://github.com/DenverCoder1/github-readme-streak-stats)
-
-</div>
-
----
-
-<div align="center">
-
-**[Full GitHub contribution history](https://github.com/Christof145?tab=overview)** · **[All pull requests](https://github.com/pulls?q=is%3Apr+author%3AChristof145)** · **[All issues](https://github.com/issues?q=author%3AChristof145)**
-
-<sub>Cards update from public GitHub data. Private contributions require provider access or a self-hosted setup; the language card is not a full accounting of every repository you've contributed to.</sub>
-
+<!-- Full-width contribution graph aligned to the stats card. -->
+<a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
+  <img width="760" src="https://github-readme-activity-graph.vercel.app/graph?username=Christof145&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true&amp;custom_title=Contribution%20activity" alt="GitHub contribution activity over time for Christof145" />
+</a><sub>Automatically generated from available GitHub activity. Private activity and language stats may not include all work.</sub>
 </div>
